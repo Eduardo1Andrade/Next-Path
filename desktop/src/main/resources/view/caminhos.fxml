@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<HBox spacing="16" xmlns="http://javafx.com/javafx" xmlns:fx="http://javafx.com/fxml" fx:controller="br.unifsa.nextpath.controller.CaminhosController">
+    <padding><Insets top="16" right="16" bottom="16" left="16"/></padding>
+    <VBox spacing="8" HBox.hgrow="ALWAYS">
+        <HBox spacing="8" alignment="CENTER_LEFT">
+            <Label text="Filtrar por curso:"/>
+            <ComboBox fx:id="comboFiltro" prefWidth="240"/>
+            <Button text="Todos" onAction="#limparFiltro"/>
+            <Button text="Atualizar cursos" onAction="#recarregarCursos"/>
+            <Label fx:id="contagem"/>
+        </HBox>
+        <TableView fx:id="tabela" VBox.vgrow="ALWAYS">
+            <columns>
+                <TableColumn fx:id="colNome" text="Caminho" prefWidth="220"/>
+                <TableColumn fx:id="colCurso" text="Curso" prefWidth="170"/>
+                <TableColumn fx:id="colDescricao" text="Descrição" prefWidth="320"/>
+            </columns>
+        </TableView>
+    </VBox>
+    <VBox spacing="8" prefWidth="360">
+        <Label text="Dados do caminho" style="-fx-font-weight: bold; -fx-font-size: 16;"/>
+        <Label text="Curso"/>
+        <ComboBox fx:id="comboCurso" maxWidth="Infinity"/>
+        <Label text="Nome"/>
+        <TextField fx:id="campoNome"/>
+        <Label text="Descrição"/>
+        <TextArea fx:id="campoDescricao" prefRowCount="3" wrapText="true"/>
+        <Label text="Rotina profissional"/>
+        <TextArea fx:id="campoRotina" prefRowCount="4" wrapText="true"/>
+        <HBox spacing="8">
+            <Button text="Novo" onAction="#novo"/>
+            <Button text="Salvar" onAction="#salvar" defaultButton="true" styleClass="accent"/>
+            <Button text="Excluir" onAction="#excluir" styleClass="danger"/>
+        </HBox>
+        <Label fx:id="mensagem"/>
+    </VBox>
+</HBox>

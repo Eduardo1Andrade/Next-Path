@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<VBox spacing="10" xmlns="http://javafx.com/javafx" xmlns:fx="http://javafx.com/fxml" fx:controller="br.unifsa.nextpath.controller.RelatoriosController">
+    <padding><Insets top="16" right="16" bottom="16" left="16"/></padding>
+    <Button text="Atualizar relatórios" onAction="#atualizar"/>
+    <HBox spacing="16" VBox.vgrow="ALWAYS">
+        <VBox spacing="6" HBox.hgrow="ALWAYS">
+            <Label text="Cursos e total de caminhos" style="-fx-font-weight: bold;"/>
+            <TableView fx:id="tabelaCursos" VBox.vgrow="ALWAYS">
+                <columns>
+                    <TableColumn fx:id="rcCurso" text="Curso" prefWidth="170"/>
+                    <TableColumn fx:id="rcArea" text="Área" prefWidth="130"/>
+                    <TableColumn fx:id="rcTotal" text="Caminhos" prefWidth="80"/>
+                </columns>
+            </TableView>
+        </VBox>
+        <VBox spacing="6" HBox.hgrow="ALWAYS">
+            <Label text="Totais por área" style="-fx-font-weight: bold;"/>
+            <TableView fx:id="tabelaAreas" VBox.vgrow="ALWAYS">
+                <columns>
+                    <TableColumn fx:id="raArea" text="Área" prefWidth="150"/>
+                    <TableColumn fx:id="raCursos" text="Cursos" prefWidth="70"/>
+                    <TableColumn fx:id="raSoma" text="Soma carga horária" prefWidth="130"/>
+                </columns>
+            </TableView>
+        </VBox>
+        <VBox spacing="6" HBox.hgrow="ALWAYS">
+            <Label text="Cursos com menos de 4 caminhos" style="-fx-font-weight: bold;"/>
+            <TableView fx:id="tabelaIncompletos" VBox.vgrow="ALWAYS">
+                <columns>
+                    <TableColumn fx:id="riCurso" text="Curso" prefWidth="170"/>
+                    <TableColumn fx:id="riTotal" text="Caminhos" prefWidth="80"/>
+                </columns>
+            </TableView>
+        </VBox>
+    </HBox>
+</VBox>

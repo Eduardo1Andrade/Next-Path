@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.control.Tab?>
+<?import javafx.scene.control.TabPane?>
+
+<TabPane xmlns="http://javafx.com/javafx" xmlns:fx="http://javafx.com/fxml" tabClosingPolicy="UNAVAILABLE">
+    <Tab text="Cursos"><fx:include source="cursos.fxml"/></Tab>
+    <Tab text="Caminhos profissionais"><fx:include source="caminhos.fxml"/></Tab>
+    <Tab text="Relatórios"><fx:include source="relatorios.fxml"/></Tab>
+</TabPane>
