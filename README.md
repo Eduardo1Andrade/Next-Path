@@ -9,8 +9,8 @@ Este repositório tem duas entregas:
 
 | Nome | GitHub |
 |------|--------|
-| _preencher_ | _preencher_ |
-| _preencher_ | _preencher_ |
+| carlos eduardo de araujo rocha | carjkls|
+
 
 > Cada integrante deve commitar a sua parte (critério de participação).
 
