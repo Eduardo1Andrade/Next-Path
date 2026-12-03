@@ -10,6 +10,7 @@ Este repositório tem duas entregas:
 | Nome | GitHub |
 |------|--------|
 | carlos eduardo de araujo rocha | carjkls|
+| Eduardo lima Andrade |
 
 
 > Cada integrante deve commitar a sua parte (critério de participação).
