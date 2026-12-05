@@ -11,6 +11,7 @@ Este repositório tem duas entregas:
 |------|--------|
 | carlos eduardo de araujo rocha | carjkls|
 | Eduardo lima Andrade |
+| Igor Paz de Melo Ferreira |
 
 
 > Cada integrante deve commitar a sua parte (critério de participação).
