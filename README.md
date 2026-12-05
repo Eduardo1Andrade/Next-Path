@@ -1,5 +1,7 @@
 # NextPath — III InterConnect Evolution (MVP técnico)
 
+aplicações em typescrpit é prototipo.
+
 Este repositório tem duas entregas:
 
 - **`desktop/`** — MVP técnico da disciplina: Java 21 + Maven + JavaFX (FXML) + PostgreSQL via JDBC, arquitetura MVC + DAO.
@@ -203,12 +205,10 @@ Perfis (seletor no canto superior direito): Visitante, Usuário, Moderador, Admi
 
 ## O que foi implementado
 
-- Home responsiva, busca textual + filtros (área, interesse, ordenação), detalhe de curso (5 cursos, 4 caminhos cada, 20 no total), detalhe de caminho.
-- Rotina universitária ilustrativa (matérias por semestre, projetos, provas, estágio, carga horária) para Engenharia de Software, Direito e Psicologia.
+- Home responsiva, busca textual + filtros (área, interesse, ordenação), detalhe de curso (5 cursos, 4 caminhos cada, 20 no total), detalhe de caminho
 - Teste de interesses com regras locais e explicação em cada sugestão ("aparece porque você marcou…").
 - Minha Jornada: salvos, próximos passos, histórico demonstrativo (com ação de limpar).
 - Depoimentos fictícios com moderação (pendente → aprovado/rejeitado); só os aprovados são públicos. Honeypot antispam no formulário.
-- Perfis simulados com aviso permanente; restrições só visuais.
 - Dados tipados em `src/data`, acesso centralizado em `src/store.tsx` (trocar por backend significa reescrever só esse arquivo).
 
 ## Fora do escopo (não implementado)
