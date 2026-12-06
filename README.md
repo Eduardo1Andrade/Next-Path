@@ -120,11 +120,6 @@ flowchart LR
 
 Estrutura de pacotes (`desktop/src/main/java/br/unifsa/nextpath`): `model`, `dao`, `service` (+ `service.strategy`), `controller`, `view`, `config`, `exception`. **Nenhuma classe de `model`, `dao`, `service`, `config` ou `exception` importa JavaFX** (o teste `CursoServiceTest` roda o núcleo sem banco e sem interface).
 
-## 6. Protótipo Figma e heurísticas de Nielsen
-
-- **Link do Figma:** _colar aqui o link do protótipo_ (telas de referência: início, buscar, Minha Jornada, NextAI, configurações).
-- **Resumo da avaliação:** _preencher com o resultado real da avaliação feita pelo grupo_. Pontos a verificar no protótipo: visibilidade do status (mensagens de salvo/erro), prevenção de erros (confirmação antes de excluir), reconhecimento em vez de memorização (listas e combos), consistência (mesmo padrão Novo/Salvar/Excluir nas telas) e mensagens de erro claras (SQLSTATE traduzido em `JdbcSupport`).
-
 ## 7. Padrões de projeto (justificativa)
 
 | Padrão | Onde | Por quê |
@@ -176,7 +171,7 @@ Hoje o desktop fala direto com o banco. Para picos (ex.: o catálogo exposto na 
 
 ---
 
-# Protótipo web (demo do pitch)
+# Protótipo web 
 
 Protótipo web navegável (React + TypeScript + Vite). Tudo é demonstração: conteúdo fictício, perfis simulados, dados salvos apenas no `localStorage` do navegador.
 
@@ -188,18 +183,6 @@ npm run dev        # abre em http://localhost:5173
 npm run build      # build de produção (pasta dist/)
 npm run preview    # serve o build
 ```
-
-Antes de apresentar, clique em **Restaurar demonstração** (barra azul no topo) para voltar aos dados iniciais.
-
-## Roteiro de apresentação (2–3 min)
-
-1. **Início**: frase de valor e CTA "Começar a explorar".
-2. **Teste de interesses** (4 perguntas, dá para pular) ou **Explorar** por área, interesse ou busca (ex.: "UX").
-3. Abra um curso (ex.: Engenharia de Software): rotina universitária ilustrativa e 4 caminhos. Abra um caminho para ver rotina, ambientes, tarefas e habilidades.
-4. Clique em **Salvar** como Visitante → convite para o modo Usuário → entre, salve e abra **Jornada**.
-5. Como **Usuário**, envie um depoimento de exemplo num curso. Ele não aparece publicamente (fica pendente).
-6. Troque para **Moderador**, abra **Moderação** e aprove. Volte ao curso: o depoimento agora aparece.
-7. Fechamento: o protótipo valida descoberta e clareza de próximos passos; backend, autenticação real e IA são etapas futuras.
 
 Perfis (seletor no canto superior direito): Visitante, Usuário, Moderador, Administrador (este também vê **Catálogo**, com edição leve de cursos e caminhos).
 
@@ -214,10 +197,6 @@ Perfis (seletor no canto superior direito): Visitante, Usuário, Moderador, Admi
 ## Fora do escopo (não implementado)
 
 Autenticação/autorização reais, banco de dados, IA (NextAI), pagamentos, notificações, analytics, importação de catálogo, app nativo, funcionamento offline, tela de Configurações e preferências de perfil.
-
-## Critérios de teste com usuários (planejados, não medidos)
-
-Com 3–5 jovens de 16–25 anos, sem ajuda: (1) achar um curso por interesse, (2) explicar um caminho profissional, (3) salvar algo. Promissor se ≥ 4 de 5 concluírem as três tarefas e disserem com as próprias palavras qual o próximo passo. A meta de carregamento (≤ 2 s em 4G) ainda não foi medida.
 
 ## Observações
 
