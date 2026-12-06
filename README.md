@@ -11,9 +11,10 @@ Este repositório tem duas entregas:
 
 | Nome | GitHub |
 |------|--------|
-| carlos eduardo de araujo rocha | carjkls|
-| Eduardo lima Andrade |
-| Igor Paz de Melo Ferreira |
+| carlos eduardo de araujo rocha | carjkls |
+| Caio Rafael Veloso de Carvalho | |
+| Eduardo lima Andrade | |
+| Igor Paz de Melo Ferreira | |
 
 
 > Cada integrante deve commitar a sua parte (critério de participação).
