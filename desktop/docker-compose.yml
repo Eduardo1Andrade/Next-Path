@@ -1,7 +1,7 @@
 # Banco local para desenvolvimento: docker compose up -d
 services:
   db:
-    image: postgres:16
+    image: postgres:latest
     environment:
       POSTGRES_DB: nextpath
       POSTGRES_PASSWORD: postgres

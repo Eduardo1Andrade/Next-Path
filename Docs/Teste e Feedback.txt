@@ -1,0 +1,10 @@
+Aluno segundo periodo:
+nome: Eraldo Medeiros
+Resumo de Feedback: 
+"Melhorar a parte da tela, fazer um filtro de características da área que a pessoa gosta e integrando uma IA"
+
+Aluno Segundo periodo:
+nome: joão pedro 
+Resumo de Feedback:
+"Achei a plataforma intuitiva e amigavel, facil entendimento.
+Como sugestão, seria legal adicionar lugar que possuem o curso ou pelo menos os maiores polos daquele curso"
